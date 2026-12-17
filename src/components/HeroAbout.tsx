@@ -64,7 +64,7 @@ export function HeroAbout() {
                 >
                   {PROFILE.name}
                   <span className="mt-2 block text-2xl text-[#8e939e] sm:text-3xl md:text-[2.1rem]">
-                    Build Better. Faster. Smarter.
+                    Software Developer & Cyber Security Enthusiast.
                   </span>
                 </motion.h1>
 
