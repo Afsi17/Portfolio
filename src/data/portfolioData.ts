@@ -177,7 +177,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'coway',
     role: 'IT Support and Network Assistant Intern',
     company: 'Coway Ltd',
-    period: 'Apr 2025 — Sep 20253000',
+    period: 'Apr 2025 — Sep 2025',
     duration: '6 mos',
     location: 'Infrastructure & Support',
     highlights: [
